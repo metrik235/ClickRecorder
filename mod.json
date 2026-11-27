@@ -1,0 +1,12 @@
+JSON
+{
+  "geode": "5.11.2",
+  "gd": {
+    "android": "2.2081"
+  },
+  "id": "chatgpt.click-recorder",
+  "name": "ClickRecorder",
+  "version": "1.0.0",
+  "developer": "Metrik",
+  "description": "Records and replays inputs in Geometry Dash Practice Mode."
+}
