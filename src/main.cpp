@@ -53,7 +53,7 @@ class $modify(ClickRecorderPlayLayer, PlayLayer) {
 
 class $modify(ClickRecorderGameLayer, GJBaseGameLayer) {
     void handleButton(bool down, int button, bool isPlayer1) {
-        if (currentLayer == this) {
+        if (static_cast<GJBaseGameLayer*>(currentLayer) == this) {
             auto elapsed = std::chrono::duration_cast<
                 std::chrono::milliseconds
             >(std::chrono::steady_clock::now() - startTime).count();
